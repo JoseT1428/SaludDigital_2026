@@ -33,7 +33,8 @@ SaludDigital_2026/
 │   └── 2do_commit.png
 │   └── 3er_commit.png
 │   └── 4to_commit.png
-│   └── 5to_commit.png
+│   └── 5to_commit_atlas.png
+│   └── 5to_commit_compass.png
 │   └── 6to_commit.png
 │
 ├── scripts/
