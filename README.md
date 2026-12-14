@@ -36,6 +36,7 @@ SaludDigital_2026/
 │   └── 5to_commit_atlas.png
 │   └── 5to_commit_compass.png
 │   └── 6to_commit.png
+│   └── 7to_commit.png
 │
 ├── scripts/
 │   └── 1_Crear_Carpetas.ipynb
